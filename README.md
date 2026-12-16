@@ -1,4 +1,4 @@
-##Interfaz gráfica con qt para registro de usuarios.
+## Interfaz gráfica con qt para registro de usuarios.
 Componentes usados:
 * QPushButton
 * QLabel
